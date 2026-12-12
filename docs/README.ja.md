@@ -48,4 +48,4 @@ pnpm preview  # ビルド成果物をプレビュー
 
 ## 著作権
 
-© 2026 Pointers-BOX. All Rights Reserved.
+Copyright © 2026 Pointers-BOX All Rights Reserved

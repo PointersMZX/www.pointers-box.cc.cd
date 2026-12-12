@@ -48,4 +48,4 @@ pnpm preview  # preview the build output
 
 ## Copyright
 
-© 2026 Pointers-BOX. All Rights Reserved.
+Copyright © 2026 Pointers-BOX All Rights Reserved

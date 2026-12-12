@@ -48,4 +48,4 @@ pnpm preview  # 預覽建置產物
 
 ## 版權
 
-© 2026 Pointers-BOX. All Rights Reserved.
+Copyright © 2026 Pointers-BOX All Rights Reserved
