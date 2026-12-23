@@ -48,4 +48,4 @@ pnpm preview  # 预览构建产物
 
 ## 版权
 
-Copyright © 2026 极星Pointers All Rights Reserved
+Copyright © 2026 Pointers. All Rights Reserved
