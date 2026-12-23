@@ -1,7 +1,7 @@
 ---
-title: "发布 Pointers-BOX_v2.4.0"
+title: "发布 Pointers-BOX v2.4.0"
 published: 2026-10-25
-category: "Pointers-BOX_v2.4.0"
+category: "Pointers-BOX"
 tags:
   - A
 comment: false

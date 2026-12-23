@@ -1,10 +1,10 @@
 ---
-title: "发布 Pointers-BOX_v2.6.0"
+title: "发布 Pointers-BOX v2.6.0"
 published: 2026-11-17
-category: "Pointers-BOX_v2.6.0"
+category: "Pointers-BOX"
 tags:
   - A
-pinned: true
+pinned: false
 comment: false
 description: "Pointers-BOX v2.6.0 正式发布：液态玻璃内容卡折射真实背景、浅色/深色双主题、多端同步更新。"
 draft: false

@@ -2,13 +2,13 @@ import type { ProfileConfig } from "../types/profileConfig";
 
 export const profileConfig: ProfileConfig = {
 	// 头像
-	avatar: "/assets/images/avatar/pointers-box.png",
+	avatar: "/assets/images/avatar/jixing.png",
 
 	// 名字
-	name: "Pointers-BOX",
+	name: "极星Pointers",
 
 	// 个人签名
-	bio: "我是Pointers-BOX，由极星（Pointers）自主开发。",
+	bio: "别有忧愁暗恨生，此时无声胜有声。",
 
 	// 链接配置
 	// 已经预装的图标集：fa7-brands，fa7-regular，fa7-solid，material-symbols，simple-icons
@@ -16,7 +16,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa7-brands:github",
-			url: "https://github.com/PointersMZX/Pointers-BOX",
+			url: "https://github.com/PointersMZX",
 			showName: false,
 		},
 		{

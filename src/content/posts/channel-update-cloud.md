@@ -1,7 +1,7 @@
 ---
 title: "发布渠道调整公告"
 published: 2026-11-17
-category: "Pointers-BOX"
+category: "官方"
 tags:
   - A
 comment: false

@@ -28,34 +28,18 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 	// 项目
 	links.push(LinkPresets.Projects);
 
-	// 关于（本站为 Pointers-BOX 官方站点，非个人博客，故不用默认「关于我」）
+	// 关于（统一官网：关于极星Pointers，非默认「关于我」）
 	links.push({
-		name: "关于 Pointers-BOX",
+		name: "关于极星Pointers",
 		url: "/about/",
 		icon: "material-symbols:person",
 	});
 
-	// 下载（外部链接，子菜单为两个渠道）
+	// 产品（统一官网：直达《官方产品文档》，各产品最新版本/下载渠道/完整更新日志都在文内）
 	links.push({
-		name: "下载",
-		url: "#",
-		icon: "material-symbols:download",
-		external: true,
-		// 子菜单
-		children: [
-			{
-				name: "GitHub",
-				url: "https://github.com/PointersMZX/Pointers-BOX/releases",
-				external: true,
-				icon: "fa7-brands:github",
-			},
-			{
-				name: "云盘",
-				url: "https://share.feijipan.com/s/2qzZO6qy",
-				external: true,
-				icon: "material-symbols:cloud",
-			},
-		],
+		name: "产品",
+		url: "/posts/official-product-doc/",
+		icon: "material-symbols:inventory-2",
 	});
 
 	return { links } as NavBarConfig;
