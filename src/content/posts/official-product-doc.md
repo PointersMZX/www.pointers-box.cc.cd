@@ -252,10 +252,6 @@ v0.9.0-Beta.2（2026-12-24 发布）
   - 截断的文件名不会再变成空名或 Windows 设备名
   - aria2 RPC 接口：令牌防暴破、默认只响应本机、网页与扩展无法自选保存目录
 
-## Pointers-Tools（个人使用的开发工具）
-
-个人使用，不对外发布，暂不提供版本与下载。
-
 ## 相关入口
 
 - 我的 GitHub：<https://github.com/PointersMZX>

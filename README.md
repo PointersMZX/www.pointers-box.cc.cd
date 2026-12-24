@@ -1,6 +1,6 @@
 # 极星Pointers 个人产品官方网站
 
-本仓库是极星Pointers 的个人产品官方网站 <https://www.pointers-box.cc.cd/> 的源代码。网站负责汇总发布全部产品（Pointers-BOX、甘露解析、甘露影视、ChiefDownloadOfficer、Pointers-Tools）的最新版本、下载渠道与版本更新日志。
+本仓库是极星Pointers 的个人产品官方网站 <https://www.pointers-box.cc.cd/> 的源代码。网站负责汇总发布全部产品（Pointers-BOX、甘露解析、甘露影视、ChiefDownloadOfficer）的最新版本、下载渠道与版本更新日志。
 
 ## 站点内容
 
