@@ -14,4 +14,4 @@ link:
     value: "https://github.com/PointersMZX/Pointers-BOX"
 ---
 
-Pointers-BOX 是由极星（Pointers）自主开发的资源分享平台，提供资源浏览、领取与分享，支持桌面端与安卓端。
+Pointers-BOX 是由极星（Pointers）自主开发的资源分享平台，提供资源浏览、领取与分享，支持 Windows（64 位 / Win7 兼容版，含便携版）、Android、Linux、macOS 与鸿蒙。
