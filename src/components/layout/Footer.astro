@@ -3,7 +3,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { url } from "@/utils/url-utils";
 
-const currentYear = new Date().getFullYear();
 
 // 读取FooterConfig.html文件内容
 let customFooterHtml = "";
@@ -39,7 +38,7 @@ try {
 				{customFooterHtml && <div set:html={customFooterHtml} />}
 			</div>
 			<div class="mx-0.5 my-2.5 flex gap-x-2 gap-y-2.5 justify-center flex-wrap">
-				Copyright &copy; <span id="copyright-year">{currentYear}</span>
+				Copyright &copy; 2026-2027
 				Pointers. All Rights Reserved
 				<span aria-hidden="true">/</span>
 				<a
